@@ -1,0 +1,19 @@
+{
+  "name": "studio-booking-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "摄影工作室预约与作品交付全栈应用",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:api": "pnpm --filter @studio/api run dev",
+    "dev:portal": "pnpm --filter @studio/portal run dev",
+    "dev:admin": "pnpm --filter @studio/admin run dev",
+    "build": "pnpm -r run build",
+    "build:api": "pnpm --filter @studio/api run build",
+    "build:portal": "pnpm --filter @studio/portal run build",
+    "build:admin": "pnpm --filter @studio/admin run build",
+    "seed": "pnpm --filter @studio/api run seed",
+    "start": "pnpm --filter @studio/api run start"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
